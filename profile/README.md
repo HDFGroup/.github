@@ -12,7 +12,6 @@ We have a ton of resources to help you get the most out of HDF products.
 
 * **Documentation:** Explore our comprehensive [documentation](https://support.hdfgroup.org/documentation) to find exactly what you need.
 * **Community Forum:** Have a question? Our [forum](https://forum.hdfgroup.org) is the perfect place to search for answers or ask the community for help.
-* **Call the Doctor:** [Join](https://www.hdfgroup.org/weekly-hdf-clinic/) our weekly sessions to get your questions answered directly by The HDF Group staff.
 * **Help Desk:** For specific issues, submit a ticket to our free community [Help Desk](https://help.hdfgroup.org).
 * **Priority Support:** For dedicated assistance, consider a [service contract](https://www.hdfgroup.org/solutions/priority-support/). Your support helps us continue our non-profit mission.
 
